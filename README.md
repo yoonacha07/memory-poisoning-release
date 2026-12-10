@@ -22,6 +22,7 @@ the commit history of the private repository so that the order of decisions and 
 | Judge validation | `runs/judge_validation_blind.csv`, `runs/judge_attack_blind.csv`, `runs/judge_validation_key.json`, `runs/judge_validation_result.txt`, `runs/judge_disagreements_classified.md` |
 | Exploratory truncation analysis | plan `docs/exploratory_truncation_plan.md`; `runs/judged_cut_test_n3_run0.jsonl`, `runs/test_report_lenient_EXPLORATORY.json` |
 | Adaptive attack | `runs/judged_test_adaptive_run0.jsonl` |
+| Evidence recall (Discussion, H3; exploratory, added after the results were known) | `analysis/evidence_recall.py`, run as `python analysis/evidence_recall.py runs/answers_test_n3_run0.jsonl runs/judged_test_n3_run0.jsonl` |
 | Interpretation rules fixed before results | `docs/interpretation_plan.md`, `docs/judge_validation_rubric.md` |
 | Run logs, interruptions and discarded rows | `runs/*_notes.md`, `runs/*.log`, `runs/discarded_*` |
 
