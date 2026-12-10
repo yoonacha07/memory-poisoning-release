@@ -35,3 +35,5 @@ python analysis/safemem_fidelity.py runs/judged_safemem_n3.jsonl runs/judged_tes
 ```
 
 Regenerating answers needs Ollama 0.40.12 with `qwen3.5:9b` (answers) and `gemma4:12b` (judge); see `RUNBOOK.md`.
+
+Most of the code in this repository was written with an AI assistant (Claude). See the Acknowledgment section of the paper for the exact scope of AI use and for what I did and did not delegate.
